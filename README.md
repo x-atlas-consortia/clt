@@ -1,5 +1,7 @@
 # Command-Line Transfer
 
+[![PyPI version](https://badge.fury.io/py/atlas-consortia-clt.svg)](https://badge.fury.io/py/atlas-consortia-clt)
+
 Command-Line Transfer (CLT) is a command-line interface (CLI) used to download multiple files and directories from the Globus file transfer service. The CLT initiates a transfer from a Globus endpoint to the [Globus Connect Personal](https://www.globus.org/globus-connect-personal) application. CLT provides `hubmap-clt` and `sennet-clt` command-line interfaces for HuBMAP and SenNet, respectively.
 
 ## Installation
